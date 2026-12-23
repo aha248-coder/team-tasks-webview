@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">משימות צוות</string>
+    <string name="blocked_external">הגישה לקישור חיצוני חסומה</string>
+    <string name="error_title">אין אפשרות לטעון את האפליקציה</string>
+    <string name="error_body">בדוק את החיבור לאינטרנט ונסה שוב.</string>
+    <string name="retry">נסה שוב</string>
+    <string name="preview_back">חזרה למשימות</string>
+    <string name="preview_print">הדפסה / PDF</string>
+    <string name="download_saved">הקובץ נשמר בהורדות: %1$s</string>
+    <string name="download_failed">שמירת הקובץ נכשלה</string>
+    <string name="dialer_unavailable">לא נמצאה אפליקציית חיוג</string>
+    <string name="mic_denied">נדרשת הרשאת מיקרופון להקלטה</string>
+    <string name="no_file_picker">לא נמצא יישום לבחירת קבצים</string>
+</resources>
