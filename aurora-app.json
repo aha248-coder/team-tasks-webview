@@ -1,0 +1,8 @@
+{
+  "packageName": "com.teamtasks.webview",
+  "name": "משימות צוות",
+  "name_en": "Team Tasks",
+  "category": "כלים",
+  "description": "רשימת המשימות היומית של הצוות. נפתח רק דף המשימות, בלי דפדפן ובלי גישה לאתרים אחרים. הכניסה לעובדי הצוות בלבד.",
+  "author": "aha248-coder"
+}

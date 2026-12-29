@@ -315,7 +315,8 @@ class MainActivity : AppCompatActivity() {
 
             override fun onPermissionRequest(request: PermissionRequest) {
                 val origin = request.origin
-                if (!AllowedOrigins.isAppPageUri(origin)) {
+                // An origin has no path, so compare scheme and host only.
+                if (origin.scheme != "https" || origin.host != AllowedOrigins.APP_HOST) {
                     request.deny()
                     return
                 }
